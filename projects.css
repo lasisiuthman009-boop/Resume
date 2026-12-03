@@ -40,7 +40,11 @@ a {
         gap: 7px;
     }
 
-    .the-projects {
-        
+    h3 {
+        font-size: 0.9rem;
+    }
+
+    li {
+        font-size: 0.7rem;
     }
 }

@@ -86,9 +86,19 @@ p {
 }
 
 
-@media (max-width: 1080px) {
+@media (max-width: 1080px) and (max-height: 1700px) {
     .navbar {
-        min-height: 70px;
+        min-height: 130px;
+    }
+
+    .navbar-toggler {
+        min-height: 80px;
+        min-width: 80px;
+    }
+
+    .navbar-toggler-icon {
+        min-height: 60px;
+        min-width: 60px;
     }
 
     body {
@@ -96,8 +106,28 @@ p {
     }
 
     .top {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 600px;
         width: 100%;
     }
+
+    .myH {
+        font-size: 4rem;
+    }
+
+    .firstp {
+        font-size: 2.3rem;
+    }
+
+    #mountain {
+        width: 90%;
+        height: 95%;
+        position: static;
+    }
+
 
     .firstcloud {
         display: none;
@@ -108,35 +138,45 @@ p {
     }
 
     .mid {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
         margin-top: 35%;
-        margin-bottom: 10%;
+        margin-bottom: 5%;
     }
 
     .emailBtn {
-        font-size: 1.3rem;
+        font-size: 3rem;
         padding: 15px;
-        border-radius: 20px;
+        border-radius: 30px;
     }
 
     .bottom-container {
-        position: static;
+        width: 100%;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
         bottom: 0;
         width: 100%;
     }
 
     .footer-link-div {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 0;
         width: 100%;
-        text-align: center;
     }
 
     .footer-link {
         position: static;
-        font-size: 1.3rem;
-        text-align: center;
+        font-size: 2.3rem;
     }
 
     .copyright {
-        text-align: center;
+        font-size: 2.6rem;
     }
 }
 
