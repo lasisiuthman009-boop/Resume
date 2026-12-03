@@ -7,155 +7,57 @@
   <title>Uthman Lasisi</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="ulogosmall.png">
+
+  <!-- BOOTSTRAP -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+    crossorigin="anonymous"></script>
 </head>
 
 <body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup"
+      aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ml-auto">
+        <a class="nav-link active" href="projects.html">Projects<span class="sr-only">(current)</span></a>
+        <a class="nav-link" href="about.html">About</a>
+      </div>
+    </div>
+  </nav>
   <div class="top">
+
+    
     <img class="firstcloud" src="new cloud.png" alt="Cloud-img">
     <h1>I'm Uthman</h1>
     <p id="firstp">a web developer</p>
     <img class="secondcloud" src="new cloud.png" alt="Cloud-img">
     <img id="mountain" src="new mountain.png" alt="Mountain-img">
+
+
   </div>
 
-  <div class="middle-container">
-    <div class="profile">
-      <img class="description" src="download.png" alt="My image">
-      <h2>Hello.</h2>
-      <p class="intro">I'm Uthman Lasisi, welcome to my website dedicated to showcasing my work and skills.</p>
-    </div>
-    <hr>
-    <div class="skills">
-      <h2>My Skills.</h2>
-      <div class="skill-row">
-        <img class="skillpic" src="My skill-modified.png" alt="My skill">
-        <h3>Web Development</h3>
-        <p class="web-dev-intro">I'm currently learning web development at a bootcamp and I'm making steady progress in
-          terms of becoming a
-          web developer. I'm grateful for this opportunity and I hope to become a professional web developer one day.
-        </p>
-      </div>
-      <div class="skill-row">
-        <img class="writing" src="Writing-modified.png" alt="writing-img">
-        <h3>Writing</h3>
-        <p>I currently study Performing Arts at Lead City University and as an area of specialization, I decided to
-          become a writer and I currently write plays and short movies.</p>
-      </div>
-    </div>
-    <hr>
-    <div class="project-div">
-      <h2>My Projects</h2>
-      <p class="project-first-p">Here are some of the projects I have created:</p>
-
-      <div class="the-projects">
-        <h3>Weather Web Application</h3>
-        <ul style="line-height: 2;">
-          <li>Built using Node.js, Express.js, EJS, HTML, CSS, Bootstrap</li>
-          <li>Developed a web application that displays current weather information for different cities</li>
-          <li>Built the application using Node.js and Express.js</li>
-          <li>Used EJS to structure and render web pages</li>
-          <li>Applied CSS and Bootstrap to create the user interface and styling</li>
-
-
-        </ul>
-        <a href="https://weather-lcsc.onrender.com">View
-          Project</a>
-      </div>
-      <div class="the-projects">
-        <h3>Tindog Website</h3>
-        <ul style="line-height: 2;">
-          <li>Developed using HTML, CSS, Bootstrap</li>
-          <li>Developed a pet companion website using HTML, CSS</li>
-          <li>Structured it using Bootstrap</li>
-
-        </ul>
-        <a href="bootstrap.html">View
-          Project</a>
-      </div>
-      <div class="the-projects">
-        <h3>Calculator </h3>
-        <ul style="line-height: 2;">
-          <li>Developed using HTML, CSS, JavaScript</li>
-          <li>Developed an interactive calculator using JavaScript</li>
-          <li>Implemented functionality for performing basic mathematical operations</li>
-          <li>Used HTML and CSS to structure and style the application</li>
-
-        </ul>
-        <a href="https://lasisiuthman009-boop.github.io/Calculator/">View
-          Project</a>
-
-
-      </div>
-      <div class="the-projects">
-        <h3>Rohi Restaurant </h3>
-        <ul style="line-height: 2;">
-          <li>Created using HTML, CSS & Bootstrap</li>
-          <li>Developed a restaurant website using HTML and CSS</li>
-          <li>Used Bootstrap to create and structure the website interface</li>
-          <li>Practised responsive web design and webpage layout</li>
-
-        </ul>
-        <a href="https://lasisiuthman009-boop.github.io/Rohi-Restaurant/">View
-          Project</a>
-
-
-      </div>
-      <div class="the-projects">
-        <h3>Random Colour Generator</h3>
-        <ul style="line-height: 2;">
-          <li>Created using HTML, CSS & Javascript</li>
-          <li>Developed an interactive webpage that generates random colours</li>
-          <li>Implemented JavaScript functionality to generate and display HEX colour codes</li>
-          <li>Designed the interface using HTML and CSS.</li>
-        </ul>
-        <a href="https://lasisiuthman009-boop.github.io/Random-Color-Generator/">View
-          Project</a>
-
-
-      </div>
-      <div class="the-projects">
-        <h3>Counter</h3>
-        <ul style="line-height: 2;">
-          <li>Created using HTML, CSS & Javascript</li>
-          <li>Developed an interactive webpage that serves as a counter</li>
-          <li>Implemented JavaScript functionality to change text color if the number is negative</li>
-          <li>Designed the interface using HTML and CSS.</li>
-        </ul>
-        <a href="https://lasisiuthman009-boop.github.io/Counter/">View
-          Project</a>
-
-
-      </div>
-      <div class="the-projects">
-        <h3>Unit Converter</h3>
-        <ul style="line-height: 2;">
-          <li>Created using HTML, CSS & Javascript</li>
-          <li>Developed an interactive webpage that helps users convert different units</li>
-          <li>Implemented JavaScript to calculate depending on the unit selected</li>
-          <li>Designed the interface using HTML and CSS.</li>
-        </ul>
-        <a href="https://lasisiuthman009-boop.github.io/Unit-Converter/">View
-          Project</a>
-
-
-      </div>
-
-
-    </div>
-    <div class="contact-me">
-      <h3>Get In Touch</h3>
-      <p id="secondp">You can contact me at the email below or also visit my social media handles.</p>
-      <a class="btn" href="mailto:lasisiuthman009@gmail.com">CONTACT ME</a>
-    </div>
+  <div class="mid">
+    <a href="mailto:lasisiuthman009@gmail.com"><button class="emailBtn">Email Me</button></a>
   </div>
 
 
   <div class="bottom-container">
+    <div class="footer-link-div">
     <a class="footer-link"
       href="https://www.linkedin.com/in/uthman-lasisi-b42368350?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a>
     <a class="footer-link" href="https://x.com/lasisiuthman247">X</a>
     <a class="footer-link" href="C:\Users\pc\Desktop\Uthman's\Web Dev\HTML - Personal site\index.html">Website</a>
     <p class="copyright">© 2026 Uthman Lasisi.</p>
+    </div>
   </div>
 
 </body>
