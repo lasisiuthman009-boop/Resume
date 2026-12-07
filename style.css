@@ -150,7 +150,7 @@ p {
     }
 
     .emailBtn {
-        font-size: 3rem;
+        font-size: 1.8rem;
         padding: 15px;
         border-radius: 30px;
     }
@@ -175,11 +175,11 @@ p {
 
     .footer-link {
         position: static;
-        font-size: 2.3rem;
+        font-size: 1.3rem;
     }
 
     .copyright {
-        font-size: 2.6rem;
+        font-size: 1rem;
     }
 }
 
