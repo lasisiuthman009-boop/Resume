@@ -50,6 +50,7 @@ p {
 
 .mid {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     width: 100%;
@@ -66,6 +67,7 @@ p {
 
 .bottom-container {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     margin: 3%;
@@ -140,6 +142,7 @@ p {
     .mid {
         width: 100%;
         display: flex;
+        flex-direction: column;
         justify-content: center;
         align-items: center;
         margin-top: 35%;
@@ -187,4 +190,70 @@ p {
         position: static;
     }
 
+}
+
+
+
+/* PROJECTS STYLING */
+
+
+
+body {
+    background-color: #f3f3f3;
+    color: rgb(20, 20, 20);
+}
+
+.projectsH {
+    color: #4facac;
+    text-align: center;
+    margin: 2%;
+}
+
+.project-div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.the-projects {
+    padding: 15px;
+    margin: 10px;
+    border-radius: 20px;
+    background-color: #d6d1d1;
+}
+
+.projectA {
+    border-radius: 10px;
+    background-color: #706e6e;
+    color: #66BFBF;
+    padding: 5px;
+}
+
+.projectA:hover {
+    color: #90fdfd;
+}
+
+
+@media (max-width: 720px) {
+    body {
+        padding: 2% 5%;
+    }
+
+    .project-div {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 7px;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    li {
+        font-size: 1rem;
+    }
+
+    .projectA {
+        font-size: 1rem;
+    }
 }
